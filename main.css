@@ -1,0 +1,222 @@
+::-roat
+
+
+
+.cantainer{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 16px;
+    padding-right: 16px;
+
+}
+
+
+
+.wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+
+
+
+.cards{
+    display: flex;
+    gap: 20px;
+
+}
+
+
+.card1{
+    background: rgb(23, 3, 252);
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    border: 2px solid rgba(30, 0, 255, 0.379);
+    box-shadow:  #20201f 0px 5px 15px;
+    border-radius: 5px;
+
+}
+
+
+
+
+.card1 :hover{
+    animation: scale 0,5s ease-in-out forwards;
+}
+
+
+
+
+.card1 span{
+color:rgb(255, 255, 255) ;
+text-align: center;
+font-size: 25px;
+font-weight: 500;
+height: 100%;
+display: flex;
+align-items: center;
+
+
+}
+
+
+
+.card2{
+    background: rgb(255, 2, 27);
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    border: 2px solid rgba(255, 0, 0, 0.078);
+    box-shadow:  #20201f 0px 5px 15px;
+    border-radius: 5px;
+
+}
+
+
+.card2 span{
+color:rgb(255, 255, 255) ;
+text-align: center;
+font-size: 25px;
+font-weight: 500;
+height: 100%;
+display: flex;
+align-items: center;
+
+
+}
+
+
+
+.card3{
+    background: rgba(7, 255, 11, 0.996);
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    border: 2px solid rgba(0, 255, 55, 0.064);
+    box-shadow: #20201f 0px 5px 15px;
+    border-radius: 5px;
+
+}
+
+.card3 span{
+color:rgb(254, 254, 253) ;
+text-align: center;
+font-size: 25px;
+font-weight: 500;
+height: 100%;
+display: flex;
+align-items: center;
+
+
+}
+
+.card4{
+    background: rgb(0, 0, 0);
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    border: 2px solid rgba(252, 252, 6, 0.018);
+    box-shadow: #20201f 0px 5px 15px;
+    border-radius: 5px;
+
+}
+
+
+
+.card4 span{
+color:rgb(252, 251, 249) ;
+text-align: center;
+font-size: 25px;
+font-weight: 500;
+height: 100%;
+display: flex;
+align-items: center;
+
+
+}
+
+
+.card5{
+    background: rgba(253, 252, 254, 0.984);
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    border: 2px solid rgb(255, 215, 0);
+    box-shadow:color #20201f;
+    border-radius: 5px;
+    animation: Bilol 2s linear infinite;
+
+}
+
+
+.card5 span{
+color:gold ;
+text-align: center;
+font-size: 25px;
+font-weight: 500;
+height: 100%;
+display: flex;
+align-items: center;
+
+
+}
+
+@keyframes Bilol{
+    0%{
+        transform: rotate(90deg);
+    }
+    25%{
+        transform: rotateX(90deg);
+    }
+    50%{
+        transform: rotateY(180deg);
+    }
+}
+
+@keyframes scale {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+ @keyframes translate {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(100px);
+  }
+}
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-200px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+
