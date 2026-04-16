@@ -167,6 +167,32 @@ height: 100%;
 display: flex;
 align-items: center;
 
+}
+
+
+.card6{
+    background: rgba(253, 252, 254, 0.984);
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    border: 2px solid rgb(255, 215, 0);
+    box-shadow:color #20201f;
+    border-radius: 5px;
+    animation: Bilol 2s linear infinite;
+
+}
+
+
+
+.card6 span{
+color:gold ;
+text-align: center;
+font-size: 25px;
+font-weight: 500;
+height: 100%;
+display: flex;
+align-items: center;
 
 }
 
@@ -180,7 +206,8 @@ align-items: center;
     50%{
         transform: rotateY(180deg);
     }
-}
+
+    
 
 @keyframes scale {
   0% {
